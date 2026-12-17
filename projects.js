@@ -125,10 +125,11 @@ function mediaMarkup(item){
 
 const grid=document.querySelector("#project-grid");
 if(grid){
-  grid.innerHTML=projects.map(p=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image"><img data-project-hero="${p.id}" alt="" loading="lazy"></div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");
-  grid.querySelectorAll("[data-project-hero]").forEach(img=>{
-    const project=projects.find(p=>p.id===img.dataset.projectHero);
-    if(project) setHero(img,project);
+  grid.innerHTML=projects.map(p=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image">${p.hero ? `<img src="${assetUrl(p.hero)}" alt="${p.title}" loading="eager" decoding="async">` : '<span class="image-fallback">PROJECT PHOTO</span>'}</div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");
+  grid.querySelectorAll(".project-image img").forEach(img=>{
+    img.addEventListener("error",()=>{
+      img.replaceWith(Object.assign(document.createElement("span"),{className:"image-fallback",textContent:"PROJECT PHOTO"}));
+    },{once:true});
   });
 }
 
