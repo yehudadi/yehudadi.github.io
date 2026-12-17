@@ -8,8 +8,24 @@ const projects = [
   {id:"linear-differential-transmission",title:"Linear Differential Transmission",category:"MECHANISM RESEARCH",description:"Research into a novel linear differential transmission concept driven by two motors, exploring potential advantages for robotic systems.",hero:"assets/images/linear-differential-transmission/hero.jpg",card:"assets/images/linear-differential-transmission/hero.jpg",tools:["Mechanical design","Transmission mechanisms","Kinematics","Research","CAD"],overview:"A research project exploring a new type of linear differential transmission driven by two motors, with the goal of identifying useful properties for selected robotics applications.",contribution:"Investigating the mechanism concept, its kinematic behavior and possible advantages compared with conventional transmission approaches.",sections:[["Concept and motivation","Explain the transmission concept and the problem it aims to address."],["Operating principle","Use diagrams and mechanism illustrations to explain how the two motor inputs produce the output motion."],["Potential applications and open questions","Discuss where the concept may be useful and what still needs to be validated."]]}
 ];
 
+// Find the hero image by filename, regardless of its supported image extension.
+function loadProjectHero(img, projectId, fallbackLabel){
+ const folder="assets/images/"+projectId+"/";
+ const extensions=["jpg","jpeg","png","webp","avif","gif"];
+ let attempt=0;
+ img.onerror=()=>{
+  attempt++;
+  if(attempt<extensions.length){img.src=folder+"hero."+extensions[attempt];}
+  else{img.remove();img.parentElement.innerHTML='<span class="image-fallback">'+fallbackLabel+'</span>';}
+ };
+ img.src=folder+"hero."+extensions[0];
+}
+
 const grid=document.querySelector("#project-grid");
-if(grid){grid.innerHTML=projects.map((p,i)=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image"><img src="${p.card}" alt="" onerror="this.remove();this.parentElement.innerHTML='<span class=\'image-fallback\'>PROJECT PHOTO</span>'"></div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");}
+if(grid){
+ grid.innerHTML=projects.map(p=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image"><img data-project-hero="${p.id}" alt=""></div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");
+ grid.querySelectorAll("[data-project-hero]").forEach(img=>loadProjectHero(img,img.dataset.projectHero,"PROJECT PHOTO"));
+}
 
 const detail=document.querySelector("#project-detail");
 if(detail){
@@ -20,6 +36,8 @@ if(detail){
   document.title=p.title+" | Yehuda Makdoosi";
   const sections=p.sections.map(([heading,body])=>`<h2>${heading}</h2><p>${body}</p>`).join("");
   const repo=p.repo?`<a class="repo-link" href="${p.repo}" target="_blank" rel="noreferrer">View project on GitHub ↗</a>`:"";
-  detail.innerHTML=`<a class="back-link" href="index.html#projects">← All projects</a><header class="detail-head"><p class="eyebrow">${p.category}</p><h1>${p.title}</h1><p class="detail-lead">${p.description}</p></header><div class="detail-hero"><img src="${p.hero}" alt="${p.title}" onerror="this.remove();this.parentElement.innerHTML='<span class=\'image-fallback\'>PROJECT HERO PHOTO</span>'"></div><div class="detail-layout"><article class="detail-content"><h2>Overview</h2><p>${p.overview}</p><h2>My contribution</h2><p>${p.contribution}</p>${sections}<h2>Gallery and demonstration</h2><div class="gallery"><div class="media-placeholder">PHOTO / CAD IMAGE</div><div class="media-placeholder">VIDEO / GIF</div></div></article><aside class="detail-aside"><h3>Tools & skills</h3><div class="skill-list">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>${repo}</aside></div>`;
+  detail.innerHTML=`<a class="back-link" href="index.html#projects">← All projects</a><header class="detail-head"><p class="eyebrow">${p.category}</p><h1>${p.title}</h1><p class="detail-lead">${p.description}</p></header><div class="detail-hero"><img data-project-hero="${p.id}" alt="${p.title}"></div><div class="detail-layout"><article class="detail-content"><h2>Overview</h2><p>${p.overview}</p><h2>My contribution</h2><p>${p.contribution}</p>${sections}<h2>Gallery and demonstration</h2><div class="gallery"><div class="media-placeholder">PHOTO / CAD IMAGE</div><div class="media-placeholder">VIDEO / GIF</div></div></article><aside class="detail-aside"><h3>Tools & skills</h3><div class="skill-list">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>${repo}</aside></div>`;
+  const heroImage=detail.querySelector("[data-project-hero]");
+  if(heroImage)loadProjectHero(heroImage,p.id,"PROJECT HERO PHOTO");
  }
 }
