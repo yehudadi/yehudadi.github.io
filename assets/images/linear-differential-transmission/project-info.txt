@@ -1,29 +1,23 @@
 PROJECT: Linear Differential Transmission
 
 GENERAL DESCRIPTION
-What is the project? What does it do? What problem does it solve?
-Write freely. Rough notes are fine.
+latest project i just start working on. the idea is to make a linear transmission between two motor that could couple them in new special way. the project is more research heavy and in its start.
 
 MY ROLE
-What parts did I personally design, build, program, test, or research?
-Be clear about what I did myself and what was done by others.
+i am the main researcher on this project. the project requires making the test hardware programing it and researching the results.
 
 PROJECT CONTEXT
-Where was the project made? (University, lab, course, personal project, workplace, etc.)
-When was it made?
-Who did I work with? (Names, roles, team members, supervisor, or organization.)
-Was it an individual or team project?
+the project is made under the supervision of dr Oded Medina, he brought the idea and looked for a student to research it.
+it started in 2026 and still in the works
 
 DESIGN AND DEVELOPMENT
-How did the project work?
-What were the main design decisions, challenges, or iterations?
-What was the final result? Is it complete or ongoing?
+the projects works by leveraging the relative speed of each motor to make a constant speed transmission that could operate both motor in there best performance regime.
 
 TOOLS AND TECHNOLOGIES
-Software:
-Hardware / components:
+Software:OnShape, arduino ide
+Hardware / components: stepper motors, speed controllers arduino nano
 Workshop processes / equipment:
-Programming languages:
+Programming languages:cpp
 Other methods or skills:
 
 KEY DETAILS TO HIGHLIGHT
