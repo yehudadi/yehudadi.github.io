@@ -1,43 +1,160 @@
+const repoRoot = "assets/images/";
+
 const projects = [
-  {id:"geoalarm",title:"GeoAlarm",category:"ANDROID APPLICATION",description:"An Android application published on GitHub. Explore the app and its implementation.",hero:"assets/images/geoalarm/hero.jpg",card:"assets/images/geoalarm/hero.jpg",tools:["Android","Mobile development"],overview:"GeoAlarm is an Android application. This page will introduce its purpose, key features and the work behind its implementation.",contribution:"Application development and implementation.",sections:[["Overview","Add a concise explanation of the problem the app addresses and how it works."],["Features and implementation","Describe the main features and the most interesting technical decisions."]],repo:"https://github.com/yehudadi/GeoAlarm"},
-  {id:"articulating-hand",title:"Articulating Robotic Hand",category:"MECHANICAL DESIGN · RESEARCH LAB",description:"A modular articulated hand mechanism designed for demanding weight, size and strength constraints, with a focus on manufacturability.",hero:"assets/images/articulating-hand/hero.jpg",card:"assets/images/articulating-hand/hero.jpg",tools:["SolidWorks","Mechanism design","Design for manufacturing","Prototyping"],overview:"Designed and developed a modular robotic-hand mechanism as part of my work as a research lab assistant.",contribution:"Mechanical design of the articulated mechanism, including joint geometry, linkages and mounting features. A central challenge was balancing strength, weight and compact dimensions while keeping the parts practical to manufacture and assemble.",sections:[["Design constraints","Explain the size, weight and strength requirements, and the trade-offs they created."],["Design for manufacturing","Show how geometry, assembly and fabrication considerations influenced the design."],["Prototype development","Document the transition from CAD to parts, fitting and assembly."]]},
-  {id:"ball-balancing-robot",title:"Ball-Balancing Robot",category:"ROBOTICS · END-TO-END DEVELOPMENT",description:"A ball-balancing robot developed from initial CAD and fabrication through computer vision, inverse kinematics and PID control.",hero:"assets/images/ball-balancing-robot/hero.jpg",card:"assets/images/ball-balancing-robot/hero.jpg",tools:["SolidWorks","3D printing","Arduino Nano","Python","OpenCV","ArUco markers","Inverse kinematics","PID control"],overview:"Designed and built a ball-balancing platform from the ground up, taking it from the first mechanical CAD model to a working integrated system.",contribution:"Designed the mechanical platform and snap-fit features, fabricated and assembled the prototype, developed camera-based ball tracking using ArUco markers and OpenCV, and implemented the control pipeline with inverse kinematics and PID control.",sections:[["Mechanical design and fabrication","Describe the CAD design, 3D-printed components, fabrication and assembly."],["Computer vision","Explain camera calibration, ArUco marker tracking and ball-position estimation."],["Kinematics and control","Describe how the desired platform motion was translated into motor commands and how PID control was tuned."],["Integration and troubleshooting","Show the challenges encountered while combining the mechanical, electrical and software systems, and how you resolved them."]]},
-  {id:"drone-imu-research",title:"Audible Excitation of Drone MEMS IMUs",category:"EXPERIMENTAL RESEARCH",description:"An investigation into whether acoustic excitation at selected frequencies could influence a drone's MEMS inertial measurement unit.",hero:"assets/images/drone-imu-research/hero.jpg",card:"assets/images/drone-imu-research/hero.jpg",tools:["MEMS IMU","Python","Experimental testing","AI-assisted coding","Data analysis","Matplotlib"],overview:"An experimental research task investigating whether acoustic signals at selected frequencies could excite or disturb a drone's MEMS inertial measurement unit.",contribution:"Developed test code to read IMU data and generate tones, then worked with AI tools to accelerate test-code development and subsequent data analysis. The experiments did not produce a strong or conclusive demonstration of the intended effect; the project is presented as an investigation, including its limitations.",sections:[["Research question and method","Explain the hypothesis, test setup, measured signals and frequency sweep."],["Data analysis","Show Matplotlib plots and explain what the data does and does not demonstrate."],["What I learned","Describe the test automation, use of AI coding tools, data processing and limitations of the experiment."]]},
-  {id:"modular-scaffolding-robot",title:"Modular Scaffolding Robot",category:"MECHANICAL DESIGN · ROBOTICS",description:"Mechanical design of a modular robot with complex geometry and connection mechanisms, developed through rapid iterative design.",hero:"assets/images/modular-scaffolding-robot/hero.jpg",card:"assets/images/modular-scaffolding-robot/hero.jpg",tools:["SolidWorks","Mechanism design","Complex assemblies","Rapid iteration","Prototyping"],overview:"A modular scaffolding robot project involving complex mechanical geometry and specialized mechanisms at the connection points.",contribution:"Worked through repeated design cycles to develop and refine the geometry and connection mechanisms, balancing motion, fit, assembly and structural requirements.",sections:[["System and mechanism","Introduce the robot architecture and explain the role of the connection points."],["Iterative design process","Show alternative designs, interference issues, revisions and the reasoning behind changes."],["Current design","Present the latest approved geometry and remaining challenges."]]},
-  {id:"portable-battery",title:"Portable High-Capacity Battery",category:"ELECTRONICS · PRODUCT DEVELOPMENT",description:"Repurposing an e-bike battery into a portable power source with voltage conversion, USB-C connectivity and custom 3D-printed end pieces.",hero:"assets/images/portable-battery/hero.jpg",card:"assets/images/portable-battery/hero.jpg",tools:["Buck converter","USB-C","USB hub","Electrical wiring","SolidWorks","3D printing","Assembly"],overview:"Converted an e-bike battery into a portable high-capacity power source by adding voltage conversion and USB connectivity.",contribution:"Integrated a buck converter, USB-C and USB hub components, designed the enclosure end pieces, and 3D-printed and assembled the housing.",sections:[["Electrical architecture","Explain the battery voltage, conversion stage, output connections and protection considerations."],["Enclosure design","Show the end-piece CAD, connector layout and fit around the electrical components."],["Assembly and testing","Document wiring, assembly, output testing and any limitations."]]},
-  {id:"linear-differential-transmission",title:"Linear Differential Transmission",category:"MECHANISM RESEARCH",description:"Research into a novel linear differential transmission concept driven by two motors, exploring potential advantages for robotic systems.",hero:"assets/images/linear-differential-transmission/hero.jpg",card:"assets/images/linear-differential-transmission/hero.jpg",tools:["Mechanical design","Transmission mechanisms","Kinematics","Research","CAD"],overview:"A research project exploring a new type of linear differential transmission driven by two motors, with the goal of identifying useful properties for selected robotics applications.",contribution:"Investigating the mechanism concept, its kinematic behavior and possible advantages compared with conventional transmission approaches.",sections:[["Concept and motivation","Explain the transmission concept and the problem it aims to address."],["Operating principle","Use diagrams and mechanism illustrations to explain how the two motor inputs produce the output motion."],["Potential applications and open questions","Discuss where the concept may be useful and what still needs to be validated."]]}
+  {
+    id:"geoalarm", title:"GeoAlarm", category:"ANDROID APPLICATION",
+    description:"An Android app that triggers an alarm when you reach a chosen location.",
+    hero:"geoalarm/hero 5.png",
+    tools:["Android Studio","Java","Google Maps API","Background location"],
+    overview:"GeoAlarm is a location-based alarm application developed as my final project in the Computer Science track in high school. Instead of setting a time, the user enters a destination and a distance threshold.",
+    contribution:"I developed the entire application independently, from the UI and user experience to the background location logic. The app converts a typed address into coordinates using the Google Maps API, monitors the user's location, calculates the distance to the destination and triggers the alarm when the selected threshold is reached. The project received a final grade of 100.",
+    sections:[["Location-based triggering","The app combines address geocoding with ongoing location monitoring to make the alarm depend on proximity rather than time."],["End-to-end development","I implemented the interface, location processing and alarm behavior in Java using Android Studio."]],
+    repo:"https://github.com/yehudadi/GeoAlarm", media:[]
+  },
+  {
+    id:"articulating-hand", title:"Articulating Robotic Hand", category:"MECHANICAL DESIGN · RESEARCH LAB",
+    description:"A compact, cable-driven robotic hand mechanism developed for a general-purpose quadruped robot.",
+    hero:null,
+    tools:["SolidWorks","Mechanism design","3D printing","Bearings and linkages","Prototyping"],
+    overview:"The hand is part of a general-purpose robot dog intended to perform a range of tasks. Its design had to be agile and compact enough to work in confined spaces, while keeping the motors and most of their mass at the base of the arm.",
+    contribution:"As a research lab assistant in Prof. Nir Shvalb's lab at Ariel University, I carried out most of the mechanical CAD work and prototype iterations in collaboration with doctoral researcher Alon David. I designed the mechanism in SolidWorks, printed and fitted parts, identified problems during testing and developed the next iterations. A working 3D-printed version was produced and the materials for the final hand were ordered; final manufacturing was postponed while the wider project moved on to other priorities.",
+    sections:[["Cable-driven articulation","Motors at the base pull tendons routed through the arm, reducing moving mass near the hand. The internal mechanism is designed to keep the sections evenly spaced as they articulate."],["From CAD to prototype","The work involved repeated cycles of modeling, 3D printing, fitting and refining the mechanism, with attention to compact packaging and manufacturability."]],
+    media:[
+      {type:"video",file:"articulating-hand/VID-20260324-WA0004.mp4",caption:"Prototype articulation test",duration:20},
+      {type:"video",file:"articulating-hand/PXL_20260513_073959392.TS.mp4",caption:"Robotic hand mechanism demonstration",duration:20}
+    ]
+  },
+  {
+    id:"ball-balancing-robot", title:"Ball-Balancing Robot", category:"ROBOTICS · END-TO-END DEVELOPMENT",
+    description:"A three-servo platform that balances a ball using computer vision and closed-loop PID control.",
+    hero:"ball-balancing-robot/hero 4.jpeg",
+    tools:["SolidWorks","3D printing","Arduino Nano","Python","OpenCV","ArUco markers","Inverse kinematics","PID control"],
+    overview:"I designed and built a complete ball-balancing platform, taking it from mechanical CAD and fabrication to a working system that continuously adjusts the platform to keep a ball from rolling off.",
+    contribution:"I handled the project from start to finish: mechanical design, snap-fit features, 3D printing, assembly, electronics and software. A webcam connected to my laptop tracks the red ball with OpenCV. ArUco markers at the platform corners provide its position and orientation. A PID controller calculates the required platform correction, which inverse kinematics converts into commands for the three servos driven by an Arduino Nano.",
+    sections:[["Vision and position estimation","OpenCV detects the ball against the platform background, while ArUco markers define the platform coordinate frame. This lets the controller work with the ball's position relative to the platform."],["Control and actuation","The PID controller determines the desired platform response. Inverse kinematics translates that response into three servo positions, closing the loop between camera measurements and physical motion."],["System integration","The main challenge was bringing mechanical design, fabrication, electronics, computer vision and control together into one reliable working project."]],
+    media:[
+      {type:"video",file:"ball-balancing-robot/PXL_20260930_194623248.mp4",caption:"Ball-balancing system in operation",duration:20},
+      {type:"video",file:"ball-balancing-robot/PXL_20260928_195458728.mp4",caption:"Platform response during a balancing test",duration:20},
+      {type:"image",file:"ball-balancing-robot/PXL_20260930_125032198.jpg",caption:"Assembled ball-balancing platform"}
+    ]
+  },
+  {
+    id:"drone-imu-research", title:"Audible Excitation of Drone MEMS IMUs", category:"EXPERIMENTAL RESEARCH",
+    description:"An experimental investigation into the response of a drone's inertial sensors to acoustic excitation.",
+    hero:"drone-imu-research/PXL_20260830_140022836.jpg",
+    tools:["MEMS IMU","Python","Betaflight","Experimental testing","Data analysis","Matplotlib"],
+    overview:"This research project explored whether sound at selected frequencies could mechanically excite a drone's MEMS inertial measurement unit and produce a measurable change in its readings.",
+    contribution:"Under the supervision of Prof. Nir Shvalb, I developed the test code to play tones while collecting IMU measurements, then processed and examined the resulting data. The investigation was an initial exploration and did not reach a conclusive demonstration of the intended effect; the work was discontinued after the early tests.",
+    sections:[["Experimental approach","The central task was to characterize the sensor response across excitation frequencies: identify any response peaks and examine the frequency range and signal level associated with them."],["Measurements and limitations","The images show the drone test hardware and example response plots. The results are presented as exploratory measurements rather than proof of a successful attack."]],
+    media:[
+      {type:"image",file:"drone-imu-research/PXL_20260830_140032307.jpg",caption:"Drone flight controller and experimental setup"},
+      {type:"image",file:"drone-imu-research/drone_response_plot  1.png",caption:"Measured IMU response during acoustic excitation"},
+      {type:"image",file:"drone-imu-research/drone_response_plot 2.png",caption:"Response data from a separate test run"},
+      {type:"image",file:"drone-imu-research/drone_response_plot  3.png",caption:"Frequency-response measurements"},
+      {type:"image",file:"drone-imu-research/drone_response_plot 4.png",caption:"Additional experimental response data"}
+    ]
+  },
+  {
+    id:"modular-scaffolding-robot", title:"Modular Scaffolding Robot", category:"MECHANICAL DESIGN · ROBOTICS",
+    description:"A modular robot made of simple units that connect and rotate to create more complex structures and motion.",
+    hero:"modular-scaffolding-robot/hero 2.jpeg",
+    tools:["Onshape","Mechanical design","Modular mechanisms","3D printing","Iterative prototyping"],
+    overview:"The concept uses multiple simple robotic units that connect to and rotate relative to one another. Coordinated movement of the connected units can produce more complex overall motion.",
+    contribution:"I work on the mechanical and physical design under the supervision of Dr. Oded Medina, as part of Eitan Avisar's master's research. My work focuses on iterating the unit geometry and developing the coupling and rotation mechanisms so that the modules can connect, detach and move while remaining simple, light, strong and practical to manufacture.",
+    sections:[["Design constraints","Each module should contribute to the overall structure without becoming mechanically complicated. The design therefore balances strength, low mass, simple actuation, reliable connections and ease of assembly."],["Ongoing development","The project is still in progress. Current work is focused on refining the mechanical design and making the connection and rotation behavior practical."]],
+    media:[
+      {type:"video",file:"modular-scaffolding-robot/PXL_20261005_184607841.mp4",caption:"Modular robot prototype and mechanism demonstration",duration:20}
+    ]
+  },
+  {
+    id:"portable-battery", title:"Portable High-Capacity Battery", category:"ELECTRONICS · PRODUCT DEVELOPMENT",
+    description:"Repurposing an e-bike battery as a portable power source with custom electronics integration and enclosure design.",
+    hero:"portable-battery/hero1.jpeg",
+    tools:["Fusion 360","Buck converters","USB charging modules","Soldering","Electrical wiring","3D printing"],
+    overview:"After my e-bike became unusable, I repurposed its battery into a portable power bank rather than leaving the battery unused.",
+    contribution:"I developed the electrical concept, selecting and integrating voltage-conversion modules, USB charging hardware, fuses and a cooling approach. I also designed a new case and handle, then soldered and assembled the electronics myself.",
+    sections:[["Electrical integration","The project combines the original battery with conversion and USB charging modules to provide useful portable outputs. The wiring, protection and component layout were part of the design work."],["Enclosure and assembly","I designed custom enclosure components in Fusion 360 and built the unit around the selected electronics."]],
+    media:[
+      {type:"video",file:"portable-battery/PXL_20261108_182652987.TS.mp4",caption:"Portable battery assembly and hardware",duration:20},
+      {type:"video",file:"portable-battery/PXL_20261108_183117486.TS.mp4",caption:"Portable power unit demonstration",duration:20}
+    ]
+  },
+  {
+    id:"linear-differential-transmission", title:"Linear Differential Transmission", category:"MECHANISM RESEARCH",
+    description:"An early-stage research project exploring a linear transmission concept driven by two motors.",
+    hero:"linear-differential-transmission/hero.jpeg",
+    tools:["Onshape","Stepper motors","Motor controllers","Arduino Nano","C++","Kinematics"],
+    overview:"This ongoing research project investigates a linear transmission in which two motor inputs are combined to produce an output motion. The concept aims to let both motors operate in favorable performance regions while providing a useful combined transmission behavior.",
+    contribution:"I am the primary student researcher, responsible for developing the test hardware, programming the control system and investigating the mechanism's behavior. The project began in 2026 under the supervision of Dr. Oded Medina and is still at an early stage.",
+    sections:[["Operating concept","The mechanism uses the relative speeds of two motors to create the desired transmission output. The current work is focused on building a test platform and characterizing its behavior."],["Current stage","This is an active research effort. The prototype and experiments are being developed, so performance claims and applications remain to be validated."]],
+    media:[
+      {type:"video",file:"linear-differential-transmission/PXL_20261202_222537292.TS.mp4",caption:"Linear differential transmission prototype",duration:20},
+      {type:"video",file:"linear-differential-transmission/PXL_20261202_222914794.TS.mp4",caption:"Two-motor transmission test",duration:20}
+    ]
+  }
 ];
 
-// Find the hero image by filename, regardless of its supported image extension.
-function loadProjectHero(img, projectId, fallbackLabel){
- const folder="assets/images/"+projectId+"/";
- const extensions=["jpg","jpeg","png","webp","avif","gif"];
- let attempt=0;
- img.onerror=()=>{
-  attempt++;
-  if(attempt<extensions.length){img.src=folder+"hero."+extensions[attempt];}
-  else{img.remove();img.parentElement.innerHTML='<span class="image-fallback">'+fallbackLabel+'</span>';}
- };
- img.src=folder+"hero."+extensions[0];
+function assetUrl(file){
+  return repoRoot + file.split("/").map(encodeURIComponent).join("/");
+}
+function videoUrl(file){
+  return "https://media.githubusercontent.com/media/yehudadi/yehudadi.github.io/main/" +
+    file.split("/").map(encodeURIComponent).join("/");
+}
+function setHero(img, project){
+  if(!project.hero){
+    img.remove();
+    img.parentElement.innerHTML='<span class="image-fallback">VIDEO DEMONSTRATION</span>';
+    return;
+  }
+  img.src=assetUrl(project.hero);
+  img.onerror=()=>{
+    img.remove();
+    img.parentElement.innerHTML='<span class="image-fallback">PROJECT PHOTO</span>';
+  };
+}
+function mediaMarkup(item){
+  const caption=item.caption;
+  if(item.type==="video"){
+    return `<figure class="gallery-item gallery-video"><video controls playsinline preload="metadata" data-max-duration="${item.duration||20}" aria-label="${caption}"><source src="${videoUrl(item.file)}" type="video/mp4">Your browser does not support video playback.</video><figcaption>${caption}</figcaption></figure>`;
+  }
+  return `<figure class="gallery-item"><img src="${assetUrl(item.file)}" alt="${caption}" loading="lazy"><figcaption>${caption}</figcaption></figure>`;
 }
 
 const grid=document.querySelector("#project-grid");
 if(grid){
- grid.innerHTML=projects.map(p=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image"><img data-project-hero="${p.id}" alt=""></div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");
- grid.querySelectorAll("[data-project-hero]").forEach(img=>loadProjectHero(img,img.dataset.projectHero,"PROJECT PHOTO"));
+  grid.innerHTML=projects.map(p=>`<a class="project-card" href="project.html?id=${p.id}"><div class="project-image"><img data-project-hero="${p.id}" alt="" loading="lazy"></div><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.description}</p></a>`).join("");
+  grid.querySelectorAll("[data-project-hero]").forEach(img=>{
+    const project=projects.find(p=>p.id===img.dataset.projectHero);
+    if(project) setHero(img,project);
+  });
 }
 
 const detail=document.querySelector("#project-detail");
 if(detail){
- const id=new URLSearchParams(location.search).get("id");
- const p=projects.find(item=>item.id===id);
- if(!p){detail.innerHTML='<p>Project not found. <a href="index.html#projects">Return to projects</a>.</p>';}
- else{
-  document.title=p.title+" | Yehuda Makdoosi";
-  const sections=p.sections.map(([heading,body])=>`<h2>${heading}</h2><p>${body}</p>`).join("");
-  const repo=p.repo?`<a class="repo-link" href="${p.repo}" target="_blank" rel="noreferrer">View project on GitHub ↗</a>`:"";
-  detail.innerHTML=`<a class="back-link" href="index.html#projects">← All projects</a><header class="detail-head"><p class="eyebrow">${p.category}</p><h1>${p.title}</h1><p class="detail-lead">${p.description}</p></header><div class="detail-hero"><img data-project-hero="${p.id}" alt="${p.title}"></div><div class="detail-layout"><article class="detail-content"><h2>Overview</h2><p>${p.overview}</p><h2>My contribution</h2><p>${p.contribution}</p>${sections}<h2>Gallery and demonstration</h2><div class="gallery"><div class="media-placeholder">PHOTO / CAD IMAGE</div><div class="media-placeholder">VIDEO / GIF</div></div></article><aside class="detail-aside"><h3>Tools & skills</h3><div class="skill-list">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>${repo}</aside></div>`;
-  const heroImage=detail.querySelector("[data-project-hero]");
-  if(heroImage)loadProjectHero(heroImage,p.id,"PROJECT HERO PHOTO");
- }
+  const id=new URLSearchParams(location.search).get("id");
+  const p=projects.find(item=>item.id===id);
+  if(!p){
+    detail.innerHTML='<p>Project not found. <a href="index.html#projects">Return to projects</a>.</p>';
+  }else{
+    document.title=p.title+" | Yehuda Makdoosi";
+    const sections=p.sections.map(([heading,body])=>`<h2>${heading}</h2><p>${body}</p>`).join("");
+    const repo=p.repo?`<a class="repo-link" href="${p.repo}" target="_blank" rel="noreferrer">View project on GitHub ↗</a>`:"";
+    const gallery=p.media.length?p.media.map(mediaMarkup).join(""):'<p class="gallery-note">No additional project media has been added yet.</p>';
+    detail.innerHTML=`<a class="back-link" href="index.html#projects">← All projects</a>
+      <header class="detail-head"><p class="eyebrow">${p.category}</p><h1>${p.title}</h1><p class="detail-lead">${p.description}</p></header>
+      <div class="detail-hero"><img data-project-hero="${p.id}" alt="${p.title}"></div>
+      <div class="detail-layout"><article class="detail-content">
+        <h2>Overview</h2><p>${p.overview}</p><h2>My contribution</h2><p>${p.contribution}</p>${sections}
+        <h2>Project media</h2><div class="gallery">${gallery}</div>
+      </article><aside class="detail-aside"><h3>Tools & skills</h3><div class="skill-list">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>${repo}</aside></div>`;
+    const heroImage=detail.querySelector("[data-project-hero]");
+    if(heroImage)setHero(heroImage,p);
+    detail.querySelectorAll("video[data-max-duration]").forEach(video=>{
+      const max=Number(video.dataset.maxDuration);
+      video.addEventListener("timeupdate",()=>{
+        if(video.currentTime>=max){video.pause();video.currentTime=max;}
+      });
+    });
+  }
 }
