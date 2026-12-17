@@ -1,0 +1,34 @@
+PROJECT: Audible Excitation of Drone MEMS IMUs
+
+GENERAL DESCRIPTION
+What is the project? What does it do? What problem does it solve?
+Write freely. Rough notes are fine.
+
+MY ROLE
+What parts did I personally design, build, program, test, or research?
+Be clear about what I did myself and what was done by others.
+
+PROJECT CONTEXT
+Where was the project made? (University, lab, course, personal project, workplace, etc.)
+When was it made?
+Who did I work with? (Names, roles, team members, supervisor, or organization.)
+Was it an individual or team project?
+
+DESIGN AND DEVELOPMENT
+How did the project work?
+What were the main design decisions, challenges, or iterations?
+What was the final result? Is it complete or ongoing?
+
+TOOLS AND TECHNOLOGIES
+Software:
+Hardware / components:
+Workshop processes / equipment:
+Programming languages:
+Other methods or skills:
+
+KEY DETAILS TO HIGHLIGHT
+Interesting technical details, measurements, constraints, results, or achievements worth showing.
+
+MEDIA NOTES (OPTIONAL)
+List the photos or videos you upload and explain what each one shows.
+You can leave this blank; captions can also be prepared later.
