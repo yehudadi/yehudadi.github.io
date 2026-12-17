@@ -1,20 +1,16 @@
 PROJECT: Audible Excitation of Drone MEMS IMUs
 
 GENERAL DESCRIPTION
-What is the project? What does it do? What problem does it solve?
-Write freely. Rough notes are fine.
+project was researching an audible attack on memes imus in drones.
 
 MY ROLE
-What parts did I personally design, build, program, test, or research?
-Be clear about what I did myself and what was done by others.
+i did the whole research from the programing of the test to unfolding the data from it.
 
 PROJECT CONTEXT
-Where was the project made? (University, lab, course, personal project, workplace, etc.)
-When was it made?
-Who did I work with? (Names, roles, team members, supervisor, or organization.)
-Was it an individual or team project?
+the project was made under the supervision of prof Nir Shvalb. he came up with the idea and was very igere for someone to research it. the project had very very little amount of funding and care but i did do some research in the field. it was made in 2026 summer
 
 DESIGN AND DEVELOPMENT
+the idea is to resonate the physical sensor of the drone imu
 How did the project work?
 What were the main design decisions, challenges, or iterations?
 What was the final result? Is it complete or ongoing?
