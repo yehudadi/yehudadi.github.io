@@ -10,16 +10,19 @@ PROJECT CONTEXT
 the project was made under the supervision of prof Nir Shvalb. he came up with the idea and was very igere for someone to research it. the project had very very little amount of funding and care but i did do some research in the field. it was made in 2026 summer
 
 DESIGN AND DEVELOPMENT
-the idea is to resonate the physical sensor of the drone imu
+the idea is to resonate the physical sensor of the drone imu with audio. the challange is to find the resonance and charachtrise it, meaning how wide is the frquency band that effects the imu and how loud should it be.
+
 How did the project work?
+the main challanges where making the code for the test. to take the imu data while you play the frequency and then examine it.
+after a couple of tests the project was left and no more research was done to it.
 What were the main design decisions, challenges, or iterations?
 What was the final result? Is it complete or ongoing?
 
 TOOLS AND TECHNOLOGIES
-Software:
-Hardware / components:
+Software:vs code, betaflight.
+Hardware / components:drone fc
 Workshop processes / equipment:
-Programming languages:
+Programming languages:python
 Other methods or skills:
 
 KEY DETAILS TO HIGHLIGHT
