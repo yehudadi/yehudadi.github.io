@@ -14,14 +14,18 @@ const projects = [
   {
     id:"articulating-hand", title:"Articulating Robotic Hand", category:"MECHANICAL DESIGN · RESEARCH LAB",
     description:"A compact, cable-driven robotic hand mechanism developed for a general-purpose quadruped robot.",
-    hero:null,
+    hero:"articulating-hand/IMG-20260318-WA0026.jpg",
     tools:["SolidWorks","Mechanism design","3D printing","Bearings and linkages","Prototyping"],
     overview:"The hand is part of a general-purpose robot dog intended to perform a range of tasks. Its design had to be agile and compact enough to work in confined spaces, while keeping the motors and most of their mass at the base of the arm.",
     contribution:"As a research lab assistant in Prof. Nir Shvalb's lab at Ariel University, I carried out most of the mechanical CAD work and prototype iterations in collaboration with doctoral researcher Alon David. I designed the mechanism in SolidWorks, printed and fitted parts, identified problems during testing and developed the next iterations. A working 3D-printed version was produced and the materials for the final hand were ordered; final manufacturing was postponed while the wider project moved on to other priorities.",
     sections:[["Cable-driven articulation","Motors at the base pull tendons routed through the arm, reducing moving mass near the hand. The internal mechanism is designed to keep the sections evenly spaced as they articulate."],["From CAD to prototype","The work involved repeated cycles of modeling, 3D printing, fitting and refining the mechanism, with attention to compact packaging and manufacturability."]],
     media:[
       {type:"video",file:"articulating-hand/VID-20260324-WA0004.mp4",caption:"Prototype articulation test",duration:20},
-      {type:"video",file:"articulating-hand/PXL_20260513_073959392.TS.mp4",caption:"Robotic hand mechanism demonstration",duration:20}
+      {type:"video",file:"articulating-hand/PXL_20260513_073959392.TS.mp4",caption:"Robotic hand mechanism demonstration",duration:20},
+      {type:"image",file:"articulating-hand/IMG-20251209-WA0016.jpg",caption:"Robotic hand development — early prototype"},
+      {type:"image",file:"articulating-hand/IMG-20260104-WA0015.jpg",caption:"Robotic hand mechanism — development view"},
+      {type:"image",file:"articulating-hand/IMG-20260318-WA0026.jpg",caption:"Robotic hand — later prototype iteration"},
+      {type:"image",file:"articulating-hand/Screenshot_20261206-071138.png",caption:"Robotic hand CAD and design reference"}
     ]
   },
   {
@@ -35,7 +39,11 @@ const projects = [
     media:[
       {type:"video",file:"ball-balancing-robot/PXL_20260930_194623248.mp4",caption:"Ball-balancing system in operation",duration:20},
       {type:"video",file:"ball-balancing-robot/PXL_20260928_195458728.mp4",caption:"Platform response during a balancing test",duration:20},
-      {type:"image",file:"ball-balancing-robot/PXL_20260930_125032198.jpg",caption:"Assembled ball-balancing platform"}
+      {type:"image",file:"ball-balancing-robot/PXL_20260930_125032198.jpg",caption:"Assembled ball-balancing platform"},
+      {type:"image",file:"ball-balancing-robot/IMG-20261206-WA0005.jpg",caption:"Ball-balancing project — additional hardware view"},
+      {type:"image",file:"ball-balancing-robot/PXL_20260826_164740842.jpg",caption:"Ball-balancing platform — prototype detail"},
+      {type:"image",file:"ball-balancing-robot/PXL_20260929_154406585.jpg",caption:"Ball-balancing system — development photo"},
+      {type:"image",file:"ball-balancing-robot/PXL_20260930_195820659.jpg",caption:"Ball-balancing platform — completed build"}
     ]
   },
   {
@@ -63,7 +71,10 @@ const projects = [
     contribution:"I work on the mechanical and physical design under the supervision of Dr. Oded Medina, as part of Eitan Avisar's master's research. My work focuses on iterating the unit geometry and developing the coupling and rotation mechanisms so that the modules can connect, detach and move while remaining simple, light, strong and practical to manufacture.",
     sections:[["Design constraints","Each module should contribute to the overall structure without becoming mechanically complicated. The design therefore balances strength, low mass, simple actuation, reliable connections and ease of assembly."],["Ongoing development","The project is still in progress. Current work is focused on refining the mechanical design and making the connection and rotation behavior practical."]],
     media:[
-      {type:"video",file:"modular-scaffolding-robot/PXL_20261005_184607841.mp4",caption:"Modular robot prototype and mechanism demonstration",duration:20}
+      {type:"video",file:"modular-scaffolding-robot/PXL_20261005_184607841.mp4",caption:"Modular robot prototype and mechanism demonstration",duration:20},
+      {type:"image",file:"modular-scaffolding-robot/IMG-20261206-WA0004.jpg",caption:"Modular robot — additional prototype view"},
+      {type:"image",file:"modular-scaffolding-robot/PXL_20261005_192248696.jpg",caption:"Modular robot — physical design iteration"},
+      {type:"image",file:"modular-scaffolding-robot/PXL_20261007_211439697.jpg",caption:"Modular robot — assembly and mechanism detail"}
     ]
   },
   {
@@ -76,7 +87,11 @@ const projects = [
     sections:[["Electrical integration","The project combines the original battery with conversion and USB charging modules to provide useful portable outputs. The wiring, protection and component layout were part of the design work."],["Enclosure and assembly","I designed custom enclosure components in Fusion 360 and built the unit around the selected electronics."]],
     media:[
       {type:"video",file:"portable-battery/PXL_20261108_182652987.TS.mp4",caption:"Portable battery assembly and hardware",duration:20},
-      {type:"video",file:"portable-battery/PXL_20261108_183117486.TS.mp4",caption:"Portable power unit demonstration",duration:20}
+      {type:"video",file:"portable-battery/PXL_20261108_183117486.TS.mp4",caption:"Portable power unit demonstration",duration:20},
+      {type:"image",file:"portable-battery/IMG-20260623-WA0165.jpg",caption:"Original e-bike battery before conversion"},
+      {type:"image",file:"portable-battery/IMG-20260623-WA0166.jpg",caption:"Battery and components for the power-bank build"},
+      {type:"image",file:"portable-battery/PXL_20260830_140022836.jpg",caption:"Portable battery project — electronics and assembly"},
+      {type:"image",file:"portable-battery/PXL_20261108_183116090.jpg",caption:"Portable power bank — completed enclosure"}
     ]
   },
   {
