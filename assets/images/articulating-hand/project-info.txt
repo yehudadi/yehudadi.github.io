@@ -1,33 +1,28 @@
 PROJECT: Articulating Robotic Hand
 
 GENERAL DESCRIPTION
-What is the project? What does it do? What problem does it solve?
-Write freely. Rough notes are fine.
+the arm is part of a general purpose robot dog that is powered by ai network. at the end the robot needs to do lots of task and that was the main factors for the hand design. the hand needed to be very agile light work in tight space constraints. it works via motors that push ropes in the base of the arm that way there is not big moments when the hand reaches to the side of the robot.
 
 MY ROLE
-What parts did I personally design, build, program, test, or research?
-Be clear about what I did myself and what was done by others.
+in the hand part of the project i did almost every thing but the core decisions i asked the doctoral student.
+my work was meinly on the cad designing the mechanism in solidworks and printing them finding the next problem and so on.
 
 PROJECT CONTEXT
+the project was made in prof Nir Shvalb lab in ariel university and i was assigned as a lab assistent in he's lab to Alon David which this project was he's in hes doctoral studies. it was in the working since 2025 and i worked on it once a week for a whole year and made good progress on it.
 Where was the project made? (University, lab, course, personal project, workplace, etc.)
-When was it made?
-Who did I work with? (Names, roles, team members, supervisor, or organization.)
-Was it an individual or team project?
 
 DESIGN AND DEVELOPMENT
-How did the project work?
-What were the main design decisions, challenges, or iterations?
-What was the final result? Is it complete or ongoing?
+the hand was created in sections that could rotate relative to one another via string. there was a complex mechanism inside that would keep each section the same degrees apart regardless of the force they experienced. there was good progress made in the project and at the end there was a working 3d printed vesion and all the materials for the finals hand was ordered. the whole manicafturing process was discussed and worked on. at the end the final version did not yet get built because of a need to progress in other things in the project unrelated to the hand but the hand will be manufactured. and i moved on to other projects in the lab.
 
 TOOLS AND TECHNOLOGIES
-Software:
-Hardware / components:
-Workshop processes / equipment:
-Programming languages:
-Other methods or skills:
+Software: solidworks and slicers
+Hardware / components: 3d printing and general hardware like screws and bearings
+Workshop processes / equipment: general equiptment like drills screw drives and dremels
+Programming languages: no programing done by me
+Other methods or skills:working with people in real projects consistently.
 
 KEY DETAILS TO HIGHLIGHT
-Interesting technical details, measurements, constraints, results, or achievements worth showing.
+quit complex mechanisms.
 
 MEDIA NOTES (OPTIONAL)
 List the photos or videos you upload and explain what each one shows.
