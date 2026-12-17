@@ -1,29 +1,22 @@
 PROJECT: GeoAlarm
 
 GENERAL DESCRIPTION
-What is the project? What does it do? What problem does it solve?
-Write freely. Rough notes are fine.
+GeoAlarm is an app that will ring to you based on location rather than time. you set a destination and distance and it will ring when you got there.
 
 MY ROLE
-What parts did I personally design, build, program, test, or research?
-Be clear about what I did myself and what was done by others.
+i did the whole project by myself. mainly programing it in android studio in java. did the whole things from front end ui/ux to background logic and using google maps api to translate text adress to quardinets.
 
 PROJECT CONTEXT
-Where was the project made? (University, lab, course, personal project, workplace, etc.)
-When was it made?
-Who did I work with? (Names, roles, team members, supervisor, or organization.)
-Was it an individual or team project?
+this was a final project in my Computer Science track in high school it was made in 2024.
 
 DESIGN AND DEVELOPMENT
-How did the project work?
-What were the main design decisions, challenges, or iterations?
-What was the final result? Is it complete or ongoing?
+the main code of the project took the user input adress then translated it to qordinates then it got the user location and would monitor it in the background and when the calculated distance was lower than needed it rang. the project was completed and i got 100.
 
 TOOLS AND TECHNOLOGIES
-Software:
+Software: android studio
 Hardware / components:
 Workshop processes / equipment:
-Programming languages:
+Programming languages:java
 Other methods or skills:
 
 KEY DETAILS TO HIGHLIGHT
