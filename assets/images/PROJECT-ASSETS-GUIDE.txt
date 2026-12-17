@@ -1,0 +1,35 @@
+PROJECT ASSET FOLDERS
+
+Each project has its own folder under assets/images/.
+
+Folder names match the project IDs used by the website:
+- geoalarm/ — GeoAlarm
+- articulating-hand/ — Articulating Robotic Hand
+- ball-balancing-robot/ — Ball-Balancing Robot
+- drone-imu-research/ — Audible Excitation of Drone MEMS IMUs
+- modular-scaffolding-robot/ — Modular Scaffolding Robot
+- portable-battery/ — Portable High-Capacity Battery
+- linear-differential-transmission/ — Linear Differential Transmission
+
+Inside each project folder:
+- project-info.txt — plain-text notes about the project. Fill in as much as you can; rough notes are welcome.
+- hero.jpg (or hero.png / hero.jpeg / hero.webp) — the main image used to introduce the project.
+- Any additional photos, diagrams, CAD screenshots, GIFs, or videos — upload directly into the same folder.
+
+MEDIA FILE NAMING
+Use descriptive names when possible, for example:
+- prototype-front.jpg
+- cad-assembly.png
+- mechanism-closeup.jpg
+- testing-video.mp4
+
+The hero image should be named exactly "hero" with its real file extension.
+Do not resize or crop images before uploading. Original dimensions and aspect ratios are useful; the website layout will be adapted to each item.
+
+CONTENT WORKFLOW
+1. Fill in project-info.txt for each project.
+2. Upload each project's hero image and any additional media into its matching folder.
+3. Tell Yehuda when all uploads are complete.
+4. The project pages will then be written and populated using the notes and media. Text will be edited into concise portfolio wording rather than copied verbatim. Images and videos will receive short, clear captions.
+
+You do not need to create folders locally. Upload files into the matching folders in this GitHub repository.
