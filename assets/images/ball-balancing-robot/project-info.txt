@@ -1,30 +1,25 @@
 PROJECT: Ball-Balancing Robot
 
 GENERAL DESCRIPTION
-What is the project? What does it do? What problem does it solve?
-Write freely. Rough notes are fine.
+ball balancing robot working with three servos arduino nano webcam for computer vision running on my laptop.
+the project is actively balancing a ball on a platform from not falling via pid control.
 
 MY ROLE
-What parts did I personally design, build, program, test, or research?
-Be clear about what I did myself and what was done by others.
+it is a personal project so i did the whole things fro start to finish from the first cad design through fabricating and code.
 
 PROJECT CONTEXT
-Where was the project made? (University, lab, course, personal project, workplace, etc.)
-When was it made?
-Who did I work with? (Names, roles, team members, supervisor, or organization.)
-Was it an individual or team project?
+the project was made by myself but i used the university lab equipment like 3d printers and common hand tools.
 
 DESIGN AND DEVELOPMENT
-How did the project work?
-What were the main design decisions, challenges, or iterations?
-What was the final result? Is it complete or ongoing?
+the project worked by getting the red ball position via python cv that recognised the red ball in the white background. then the platform border oriantations and position was collected via Aruco markers in the corners. then the ball and platform relative position was known a pid tuned algorithm gave the correct position of the platform. the position was translated to servo motor positions via inverse kinematics formulas.
+the project was finished and is working.
+the challenges where the wide spectrum of fields that needed to finish it. and going through the hardships of finishing a projects when the fun parts are over.
 
 TOOLS AND TECHNOLOGIES
-Software:
-Hardware / components:
-Workshop processes / equipment:
-Programming languages:
-Other methods or skills:
+Software: vscode arduino ide solidworks, claude
+Hardware / components: servos arduino nano 3d printing
+Programming languages: python cpp
+Other methods or skills:working and learning alone. finishing 
 
 KEY DETAILS TO HIGHLIGHT
 Interesting technical details, measurements, constraints, results, or achievements worth showing.
