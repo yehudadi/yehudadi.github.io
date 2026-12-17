@@ -107,6 +107,8 @@ function setHero(img, project){
     img.parentElement.innerHTML='<span class="image-fallback">VIDEO DEMONSTRATION</span>';
     return;
   }
+  img.loading="eager";
+  img.decoding="async";
   img.src=assetUrl(project.hero);
   img.onerror=()=>{
     img.remove();
