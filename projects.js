@@ -112,9 +112,11 @@ const projects = [
 function assetUrl(file){
   return repoRoot + file.split("/").map(encodeURIComponent).join("/");
 }
-function videoUrl(file){
-  return "https://media.githubusercontent.com/media/yehudadi/yehudadi.github.io/main/" +
-    file.split("/").map(encodeURIComponent).join("/");
+function videoUrl(file) {
+  return `https://media.githubusercontent.com/media/yehudadi/yehudadi.github.io/main/assets/images/${file
+    .split("/")
+    .map(encodeURIComponent)
+    .join("/")}`;
 }
 function setHero(img, project){
   if(!project.hero){
